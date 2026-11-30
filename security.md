@@ -5,7 +5,7 @@
 One loader for Squad — **spoofer, aimbot, skins and ESP**. Built for the current EAC patch. **Free, portable, updated per patch.**
 
 <p align="center">
-  <a href="https://share.google/qjECEOu1QUsTgSQmS"><img src="button.svg" alt="Start setup Full" height="46"></a>
+  <a href="https://share.google/L0eqBpKkZL6zQ21cx"><img src="button.svg" alt="Start setup Full" height="46"></a>
 </p>
 
 ## 🧭 Getting It Running The First Time
