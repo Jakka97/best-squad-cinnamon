@@ -197,4 +197,4 @@ Use the button in the Quick Start section.
 
 ---
 
-*Squad · Updated 2026-12-20 · Shared under the MIT License*
+*Squad · Updated 2026-12-21 · Shared under the MIT License*
